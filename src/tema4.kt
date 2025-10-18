@@ -19,6 +19,7 @@ fun main() {
     for (i in number) {
         sumA += i
     }
+    oiuhuh
     var totalSum = sumA + sumMult
     println("в) сумма нечетных элементов sum = $sumA + сумма кратных $divisor ($sumMult) = $totalSum")
 }
